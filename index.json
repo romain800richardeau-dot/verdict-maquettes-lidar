@@ -3047,6 +3047,36 @@
     },
     "total_s": 30.3
   },
+  "e663400_n6906300_w1700": {
+    "arbres": 8660,
+    "batiments": 616,
+    "cote_m": 1700,
+    "dalles": 9,
+    "date": "2026-11-30",
+    "label": "Creil",
+    "lat": 49.255313,
+    "lon": 2.497333,
+    "mo": 9.74,
+    "phys": true,
+    "plages": 0,
+    "points": 37397084,
+    "telechargees": 9,
+    "temps": {
+      "1 geometrie": 0.0,
+      "2 dalles WFS": 1.1,
+      "4 telechargement dalles": 131.4,
+      "4b lecture par plages": 0.0,
+      "5 crop + fusion": 16.4,
+      "6 emprises BDTOPO": 1.0,
+      "7 roofer": 70.9,
+      "8a maillage batiments": 0.7,
+      "8b maillage sol": 0.5,
+      "8c arbres": 0.3,
+      "8d grille physique": 1.2,
+      "9 export GLB": 0.1
+    },
+    "total_s": 223.5
+  },
   "e663400_n6906400": {
     "arbres": 3055,
     "batiments": 35,
