@@ -4302,6 +4302,36 @@
     },
     "total_s": 277.9
   },
+  "e837900_n6363000_w2800": {
+    "arbres": 8948,
+    "batiments": 759,
+    "cote_m": 2800,
+    "dalles": 15,
+    "date": "2026-12-01",
+    "label": "Saint-Paul-Trois-Châteaux",
+    "lat": 44.352434,
+    "lon": 4.730153,
+    "mo": 9.94,
+    "phys": true,
+    "plages": 0,
+    "points": 122716112,
+    "telechargees": 15,
+    "temps": {
+      "1 geometrie": 0.0,
+      "2 dalles WFS": 1.3,
+      "4 telechargement dalles": 137.8,
+      "4b lecture par plages": 0.0,
+      "5 crop + fusion": 43.0,
+      "6 emprises BDTOPO": 0.9,
+      "7 roofer": 167.7,
+      "8a maillage batiments": 1.0,
+      "8b maillage sol": 0.4,
+      "8c arbres": 0.5,
+      "8d grille physique": 1.7,
+      "9 export GLB": 0.2
+    },
+    "total_s": 354.6
+  },
   "e840500_n6513200_w800": {
     "arbres": 8865,
     "batiments": 503,
