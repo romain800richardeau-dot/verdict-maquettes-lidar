@@ -418,6 +418,36 @@
     "mo": 9.11,
     "phys": true
   },
+  "e366500_n6958100_w600": {
+    "arbres": 3473,
+    "batiments": 322,
+    "cote_m": 600,
+    "dalles": 2,
+    "date": "2026-12-01",
+    "label": "Cherbourg-en-Cotentin",
+    "lat": 49.634282,
+    "lon": -1.616746,
+    "mo": 9.27,
+    "phys": true,
+    "plages": 0,
+    "points": 7942373,
+    "telechargees": 2,
+    "temps": {
+      "1 geometrie": 0.0,
+      "2 dalles WFS": 1.2,
+      "4 telechargement dalles": 17.5,
+      "4b lecture par plages": 0.0,
+      "5 crop + fusion": 4.9,
+      "6 emprises BDTOPO": 1.2,
+      "7 roofer": 71.9,
+      "8a maillage batiments": 0.8,
+      "8b maillage sol": 0.5,
+      "8c arbres": 0.1,
+      "8d grille physique": 1.3,
+      "9 export GLB": 0.2
+    },
+    "total_s": 99.6
+  },
   "e366600_n6958100": {
     "arbres": 2486,
     "batiments": 287,
