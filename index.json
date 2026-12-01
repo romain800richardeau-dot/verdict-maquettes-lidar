@@ -1939,6 +1939,36 @@
     "mo": 8.85,
     "phys": true
   },
+  "e642800_n6832800": {
+    "arbres": 3120,
+    "batiments": 309,
+    "cote_m": 500,
+    "dalles": 4,
+    "date": "2026-12-01",
+    "label": "Ollainville",
+    "lat": 48.592878,
+    "lon": 2.224342,
+    "mo": 9.02,
+    "phys": true,
+    "plages": 0,
+    "points": 3953938,
+    "telechargees": 4,
+    "temps": {
+      "1 geometrie": 0.0,
+      "2 dalles WFS": 0.9,
+      "4 telechargement dalles": 29.6,
+      "4b lecture par plages": 0.0,
+      "5 crop + fusion": 2.0,
+      "6 emprises BDTOPO": 0.7,
+      "7 roofer": 6.5,
+      "8a maillage batiments": 0.3,
+      "8b maillage sol": 0.3,
+      "8c arbres": 0.1,
+      "8d grille physique": 0.5,
+      "9 export GLB": 0.2
+    },
+    "total_s": 41.1
+  },
   "e644100_n6866000_w800": {
     "arbres": 4511,
     "batiments": 213,
