@@ -1423,6 +1423,36 @@
     "mo": 10.35,
     "phys": true
   },
+  "e572700_n6278800_w800": {
+    "arbres": 7203,
+    "batiments": 1945,
+    "cote_m": 800,
+    "dalles": 4,
+    "date": "2026-12-01",
+    "label": "Toulouse",
+    "lat": 43.596821,
+    "lon": 1.423885,
+    "mo": 11.94,
+    "phys": true,
+    "plages": 0,
+    "points": 15418021,
+    "telechargees": 4,
+    "temps": {
+      "1 geometrie": 0.0,
+      "2 dalles WFS": 1.1,
+      "4 telechargement dalles": 130.8,
+      "4b lecture par plages": 0.0,
+      "5 crop + fusion": 9.6,
+      "6 emprises BDTOPO": 0.9,
+      "7 roofer": 54.7,
+      "8a maillage batiments": 2.8,
+      "8b maillage sol": 0.4,
+      "8c arbres": 0.2,
+      "8d grille physique": 4.1,
+      "9 export GLB": 0.2
+    },
+    "total_s": 204.8
+  },
   "e573500_n6279600_w600": {
     "arbres": 5309,
     "batiments": 352,
