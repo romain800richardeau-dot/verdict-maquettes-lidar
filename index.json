@@ -6291,6 +6291,36 @@
     },
     "total_s": 77.7
   },
+  "e956500_n6666700_w800": {
+    "arbres": 2793,
+    "batiments": 305,
+    "cote_m": 800,
+    "dalles": 2,
+    "date": "2026-12-08",
+    "label": "Arc-sous-Cicon",
+    "lat": 47.051128,
+    "lon": 6.37983,
+    "mo": 8.97,
+    "phys": true,
+    "plages": 0,
+    "points": 11399741,
+    "telechargees": 2,
+    "temps": {
+      "1 geometrie": 0.0,
+      "2 dalles WFS": 1.4,
+      "4 telechargement dalles": 62.8,
+      "4b lecture par plages": 0.0,
+      "5 crop + fusion": 3.5,
+      "6 emprises BDTOPO": 1.1,
+      "7 roofer": 8.7,
+      "8a maillage batiments": 0.2,
+      "8b maillage sol": 0.3,
+      "8c arbres": 0.0,
+      "8d grille physique": 0.4,
+      "9 export GLB": 0.1
+    },
+    "total_s": 78.6
+  },
   "e956600_n6223700_w800": {
     "arbres": 8829,
     "batiments": 407,
