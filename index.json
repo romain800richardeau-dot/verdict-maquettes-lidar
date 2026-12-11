@@ -3595,6 +3595,36 @@
     },
     "total_s": 96.6
   },
+  "e658600_n6864300_w800": {
+    "arbres": 6896,
+    "batiments": 1881,
+    "cote_m": 800,
+    "dalles": 4,
+    "date": "2026-12-11",
+    "label": "Bagnolet",
+    "lat": 48.87739,
+    "lon": 2.435535,
+    "mo": 11.76,
+    "phys": true,
+    "plages": 0,
+    "points": 10631941,
+    "telechargees": 4,
+    "temps": {
+      "1 geometrie": 0.0,
+      "2 dalles WFS": 1.7,
+      "4 telechargement dalles": 62.8,
+      "4b lecture par plages": 0.0,
+      "5 crop + fusion": 5.3,
+      "6 emprises BDTOPO": 1.6,
+      "7 roofer": 42.7,
+      "8a maillage batiments": 3.7,
+      "8b maillage sol": 0.5,
+      "8c arbres": 0.2,
+      "8d grille physique": 5.9,
+      "9 export GLB": 0.2
+    },
+    "total_s": 124.7
+  },
   "e658800_n6865000_w800": {
     "arbres": 7061,
     "batiments": 2225,
