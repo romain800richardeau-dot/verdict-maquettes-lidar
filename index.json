@@ -5677,6 +5677,36 @@
     "mo": 10.7,
     "phys": true
   },
+  "e851800_n6314300_w900": {
+    "arbres": 7412,
+    "batiments": 211,
+    "cote_m": 900,
+    "dalles": 4,
+    "date": "2026-12-14",
+    "label": "Avignon",
+    "lat": 43.911355,
+    "lon": 4.889863,
+    "mo": 9.04,
+    "phys": true,
+    "plages": 0,
+    "points": 21252546,
+    "telechargees": 4,
+    "temps": {
+      "1 geometrie": 0.0,
+      "2 dalles WFS": 3.1,
+      "4 telechargement dalles": 15.1,
+      "4b lecture par plages": 0.0,
+      "5 crop + fusion": 9.3,
+      "6 emprises BDTOPO": 4.7,
+      "7 roofer": 29.7,
+      "8a maillage batiments": 0.5,
+      "8b maillage sol": 0.4,
+      "8c arbres": 0.2,
+      "8d grille physique": 0.9,
+      "9 export GLB": 0.2
+    },
+    "total_s": 64.2
+  },
   "e864700_n6315600_w800": {
     "arbres": 7029,
     "batiments": 1838,
