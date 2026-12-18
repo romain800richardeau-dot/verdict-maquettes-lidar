@@ -3906,6 +3906,36 @@
     "mo": 12.64,
     "phys": true
   },
+  "e658900_n6865100": {
+    "arbres": 3575,
+    "batiments": 1099,
+    "cote_m": 500,
+    "dalles": 4,
+    "date": "2026-12-18",
+    "label": "Romainville",
+    "lat": 48.884603,
+    "lon": 2.439548,
+    "mo": 10.4,
+    "phys": true,
+    "plages": 0,
+    "points": 4299378,
+    "telechargees": 4,
+    "temps": {
+      "1 geometrie": 0.0,
+      "2 dalles WFS": 0.9,
+      "4 telechargement dalles": 381.7,
+      "4b lecture par plages": 0.0,
+      "5 crop + fusion": 2.4,
+      "6 emprises BDTOPO": 1.4,
+      "7 roofer": 17.4,
+      "8a maillage batiments": 2.2,
+      "8b maillage sol": 0.4,
+      "8c arbres": 0.1,
+      "8d grille physique": 3.5,
+      "9 export GLB": 0.2
+    },
+    "total_s": 410.1
+  },
   "e660100_n6448900_w3200": {
     "arbres": 8999,
     "batiments": 584,
