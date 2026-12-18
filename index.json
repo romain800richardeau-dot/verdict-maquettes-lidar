@@ -3827,6 +3827,36 @@
     },
     "total_s": 59.5
   },
+  "e664700_n6845300_w800": {
+    "arbres": 8812,
+    "batiments": 980,
+    "cote_m": 800,
+    "dalles": 4,
+    "date": "2026-12-18",
+    "label": "Brunoy",
+    "lat": 48.706875,
+    "lon": 2.520277,
+    "mo": 9.99,
+    "phys": true,
+    "plages": 0,
+    "points": 12908875,
+    "telechargees": 4,
+    "temps": {
+      "1 geometrie": 0.0,
+      "2 dalles WFS": 1.2,
+      "4 telechargement dalles": 571.8,
+      "4b lecture par plages": 0.0,
+      "5 crop + fusion": 4.2,
+      "6 emprises BDTOPO": 1.4,
+      "7 roofer": 15.3,
+      "8a maillage batiments": 0.7,
+      "8b maillage sol": 0.3,
+      "8c arbres": 0.1,
+      "8d grille physique": 1.1,
+      "9 export GLB": 0.2
+    },
+    "total_s": 596.3
+  },
   "e665500_n6362300_w800": {
     "arbres": 7832,
     "batiments": 438,
