@@ -2288,6 +2288,36 @@
     },
     "total_s": 49
   },
+  "e635900_n6856000_w1700": {
+    "arbres": 8821,
+    "batiments": 2915,
+    "cote_m": 1700,
+    "dalles": 4,
+    "date": "2026-12-18",
+    "label": "Versailles",
+    "lat": 48.80089,
+    "lon": 2.127306,
+    "mo": 19.89,
+    "phys": true,
+    "plages": 0,
+    "points": 55996120,
+    "telechargees": 4,
+    "temps": {
+      "1 geometrie": 0.0,
+      "2 dalles WFS": 1.2,
+      "4 telechargement dalles": 49.3,
+      "4b lecture par plages": 0.0,
+      "5 crop + fusion": 24.0,
+      "6 emprises BDTOPO": 8.9,
+      "7 roofer": 240.5,
+      "8a maillage batiments": 6.4,
+      "8b maillage sol": 0.7,
+      "8c arbres": 0.3,
+      "8d grille physique": 10.4,
+      "9 export GLB": 0.2
+    },
+    "total_s": 342.0
+  },
   "e637400_n6865600_w900": {
     "arbres": 8736,
     "batiments": 1628,
