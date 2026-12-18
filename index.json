@@ -3625,6 +3625,36 @@
     },
     "total_s": 41.0
   },
+  "e656800_n6862400_w1300": {
+    "arbres": 8945,
+    "batiments": 2377,
+    "cote_m": 1300,
+    "dalles": 6,
+    "date": "2026-12-18",
+    "label": "Paris",
+    "lat": 48.860185,
+    "lon": 2.411188,
+    "mo": 15.91,
+    "phys": true,
+    "plages": 0,
+    "points": 31316256,
+    "telechargees": 6,
+    "temps": {
+      "1 geometrie": 0.0,
+      "2 dalles WFS": 0.9,
+      "4 telechargement dalles": 17.5,
+      "4b lecture par plages": 0.0,
+      "5 crop + fusion": 14.7,
+      "6 emprises BDTOPO": 1.2,
+      "7 roofer": 122.0,
+      "8a maillage batiments": 8.2,
+      "8b maillage sol": 0.4,
+      "8c arbres": 0.4,
+      "8d grille physique": 14.0,
+      "9 export GLB": 0.3
+    },
+    "total_s": 179.4
+  },
   "e656900_n6866300_w1200": {
     "arbres": 8000,
     "batiments": 1703,
