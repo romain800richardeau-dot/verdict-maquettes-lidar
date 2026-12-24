@@ -336,6 +336,36 @@
     },
     "total_s": 67.5
   },
+  "e352300_n6691600_w800": {
+    "arbres": 8360,
+    "batiments": 595,
+    "cote_m": 800,
+    "dalles": 4,
+    "date": "2026-12-24",
+    "label": "Saint-Herblain",
+    "lat": 47.23356,
+    "lon": -1.598282,
+    "mo": 9.41,
+    "phys": true,
+    "plages": 0,
+    "points": 12146050,
+    "telechargees": 4,
+    "temps": {
+      "1 geometrie": 0.0,
+      "2 dalles WFS": 0.7,
+      "4 telechargement dalles": 41.6,
+      "4b lecture par plages": 0.0,
+      "5 crop + fusion": 6.9,
+      "6 emprises BDTOPO": 0.8,
+      "7 roofer": 17.1,
+      "8a maillage batiments": 1.1,
+      "8b maillage sol": 0.4,
+      "8c arbres": 0.2,
+      "8d grille physique": 1.6,
+      "9 export GLB": 0.2
+    },
+    "total_s": 70.6
+  },
   "e353600_n6689500": {
     "arbres": 3626,
     "batiments": 1279,
