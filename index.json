@@ -2629,6 +2629,36 @@
     },
     "total_s": 51.3
   },
+  "e644300_n6866000_w1400": {
+    "arbres": 8851,
+    "batiments": 1707,
+    "cote_m": 1400,
+    "dalles": 6,
+    "date": "2026-12-26",
+    "label": "Puteaux",
+    "lat": 48.891599,
+    "lon": 2.240351,
+    "mo": 14.64,
+    "phys": true,
+    "plages": 0,
+    "points": 32580711,
+    "telechargees": 6,
+    "temps": {
+      "1 geometrie": 0.0,
+      "2 dalles WFS": 1.2,
+      "4 telechargement dalles": 39.0,
+      "4b lecture par plages": 0.0,
+      "5 crop + fusion": 15.2,
+      "6 emprises BDTOPO": 1.8,
+      "7 roofer": 158.2,
+      "8a maillage batiments": 6.7,
+      "8b maillage sol": 0.4,
+      "8c arbres": 0.4,
+      "8d grille physique": 12.0,
+      "9 export GLB": 0.2
+    },
+    "total_s": 235.0
+  },
   "e644500_n6860000_w800": {
     "arbres": 8392,
     "batiments": 1742,
