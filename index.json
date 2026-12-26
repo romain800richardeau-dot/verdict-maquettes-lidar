@@ -5052,6 +5052,36 @@
     },
     "total_s": 51.9
   },
+  "e808000_n6635000": {
+    "arbres": 3256,
+    "batiments": 194,
+    "cote_m": 500,
+    "dalles": 4,
+    "date": "2026-12-26",
+    "label": "Le Creusot",
+    "lat": 46.806426,
+    "lon": 4.416306,
+    "mo": 9.1,
+    "phys": true,
+    "plages": 0,
+    "points": 5201758,
+    "telechargees": 4,
+    "temps": {
+      "1 geometrie": 0.0,
+      "2 dalles WFS": 1.5,
+      "4 telechargement dalles": 24.3,
+      "4b lecture par plages": 0.0,
+      "5 crop + fusion": 2.2,
+      "6 emprises BDTOPO": 0.8,
+      "7 roofer": 7.9,
+      "8a maillage batiments": 0.3,
+      "8b maillage sol": 0.4,
+      "8c arbres": 0.0,
+      "8d grille physique": 0.4,
+      "9 export GLB": 0.2
+    },
+    "total_s": 38.0
+  },
   "e808500_n6484300_w800": {
     "arbres": 7400,
     "batiments": 787,
