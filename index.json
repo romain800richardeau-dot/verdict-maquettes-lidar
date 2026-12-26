@@ -5963,6 +5963,36 @@
     },
     "total_s": 1115.9
   },
+  "e844400_n6519500_w900": {
+    "arbres": 7194,
+    "batiments": 561,
+    "cote_m": 900,
+    "dalles": 2,
+    "date": "2026-12-26",
+    "label": "Lyon",
+    "lat": 45.759815,
+    "lon": 4.857866,
+    "mo": 11.68,
+    "phys": true,
+    "plages": 0,
+    "points": 32623037,
+    "telechargees": 2,
+    "temps": {
+      "1 geometrie": 0.0,
+      "2 dalles WFS": 1.4,
+      "4 telechargement dalles": 183.1,
+      "4b lecture par plages": 0.0,
+      "5 crop + fusion": 13.8,
+      "6 emprises BDTOPO": 1.1,
+      "7 roofer": 174.8,
+      "8a maillage batiments": 1.7,
+      "8b maillage sol": 0.5,
+      "8c arbres": 0.1,
+      "8d grille physique": 2.8,
+      "9 export GLB": 0.2
+    },
+    "total_s": 379.4
+  },
   "e844500_n6519300_w1200": {
     "arbres": 8470,
     "batiments": 1261,
