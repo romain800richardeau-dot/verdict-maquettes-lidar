@@ -2978,6 +2978,36 @@
     },
     "total_s": 76.2
   },
+  "e648200_n6870600_w700": {
+    "arbres": 7249,
+    "batiments": 837,
+    "cote_m": 700,
+    "dalles": 2,
+    "date": "2026-12-26",
+    "label": "Gennevilliers",
+    "lat": 48.93329,
+    "lon": 2.292975,
+    "mo": 10.41,
+    "phys": true,
+    "plages": 0,
+    "points": 8638107,
+    "telechargees": 2,
+    "temps": {
+      "1 geometrie": 0.0,
+      "2 dalles WFS": 1.2,
+      "4 telechargement dalles": 3.7,
+      "4b lecture par plages": 0.0,
+      "5 crop + fusion": 4.4,
+      "6 emprises BDTOPO": 1.0,
+      "7 roofer": 24.7,
+      "8a maillage batiments": 2.1,
+      "8b maillage sol": 0.6,
+      "8c arbres": 0.2,
+      "8d grille physique": 3.4,
+      "9 export GLB": 0.2
+    },
+    "total_s": 41.4
+  },
   "e648300_n6862200": {
     "batiments": 156,
     "date": "2026-07-05",
