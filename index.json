@@ -336,6 +336,36 @@
     },
     "total_s": 67.5
   },
+  "e352000_n6789300": {
+    "arbres": 733,
+    "batiments": 717,
+    "cote_m": 500,
+    "dalles": 3,
+    "date": "2026-12-30",
+    "label": "Rennes",
+    "lat": 48.111255,
+    "lon": -1.67871,
+    "mo": 12.18,
+    "phys": true,
+    "plages": 0,
+    "points": 6523484,
+    "telechargees": 3,
+    "temps": {
+      "1 geometrie": 0.0,
+      "2 dalles WFS": 1.1,
+      "4 telechargement dalles": 4.5,
+      "4b lecture par plages": 0.0,
+      "5 crop + fusion": 3.4,
+      "6 emprises BDTOPO": 1.3,
+      "7 roofer": 27.6,
+      "8a maillage batiments": 1.7,
+      "8b maillage sol": 0.2,
+      "8c arbres": 0.0,
+      "8d grille physique": 2.8,
+      "9 export GLB": 0.2
+    },
+    "total_s": 42.8
+  },
   "e352300_n6691600_w800": {
     "arbres": 8360,
     "batiments": 595,
