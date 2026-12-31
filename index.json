@@ -4577,6 +4577,36 @@
     },
     "total_s": 59.5
   },
+  "e664500_n6878100_w600": {
+    "arbres": 6464,
+    "batiments": 686,
+    "cote_m": 600,
+    "dalles": 2,
+    "date": "2026-12-31",
+    "label": "Roissy-en-France",
+    "lat": 49.001836,
+    "lon": 2.51482,
+    "mo": 9.73,
+    "phys": true,
+    "plages": 0,
+    "points": 6521420,
+    "telechargees": 2,
+    "temps": {
+      "1 geometrie": 0.0,
+      "2 dalles WFS": 1.0,
+      "4 telechargement dalles": 39.2,
+      "4b lecture par plages": 0.0,
+      "5 crop + fusion": 2.1,
+      "6 emprises BDTOPO": 1.1,
+      "7 roofer": 9.8,
+      "8a maillage batiments": 0.6,
+      "8b maillage sol": 0.2,
+      "8c arbres": 0.1,
+      "8d grille physique": 0.9,
+      "9 export GLB": 0.1
+    },
+    "total_s": 55.1
+  },
   "e664700_n6845300_w800": {
     "arbres": 8812,
     "batiments": 980,
