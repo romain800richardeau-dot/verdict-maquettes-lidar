@@ -5322,6 +5322,36 @@
     },
     "total_s": 141.6
   },
+  "e779700_n6800100": {
+    "arbres": 1074,
+    "batiments": 1367,
+    "cote_m": 500,
+    "dalles": 2,
+    "date": "2026-12-31",
+    "label": "Troyes",
+    "lat": 48.296347,
+    "lon": 4.0747,
+    "mo": 12.68,
+    "phys": true,
+    "plages": 0,
+    "points": 4383825,
+    "telechargees": 2,
+    "temps": {
+      "1 geometrie": 0.0,
+      "2 dalles WFS": 1.3,
+      "4 telechargement dalles": 22.5,
+      "4b lecture par plages": 0.0,
+      "5 crop + fusion": 2.9,
+      "6 emprises BDTOPO": 1.3,
+      "7 roofer": 26.0,
+      "8a maillage batiments": 2.0,
+      "8b maillage sol": 0.2,
+      "8c arbres": 0.0,
+      "8d grille physique": 3.5,
+      "9 export GLB": 0.2
+    },
+    "total_s": 60.1
+  },
   "e780000_n6800300_w800": {
     "arbres": 6676,
     "batiments": 1796,
