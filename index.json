@@ -5652,6 +5652,36 @@
     },
     "total_s": 354.6
   },
+  "e838300_n6270900": {
+    "arbres": 1587,
+    "batiments": 69,
+    "cote_m": 500,
+    "dalles": 2,
+    "date": "2026-12-31",
+    "label": "Arles",
+    "lat": 43.523698,
+    "lon": 4.710148,
+    "mo": 8.67,
+    "phys": true,
+    "plages": 0,
+    "points": 9272922,
+    "telechargees": 2,
+    "temps": {
+      "1 geometrie": 0.0,
+      "2 dalles WFS": 1.2,
+      "4 telechargement dalles": 5.9,
+      "4b lecture par plages": 0.0,
+      "5 crop + fusion": 3.9,
+      "6 emprises BDTOPO": 0.7,
+      "7 roofer": 3.5,
+      "8a maillage batiments": 0.1,
+      "8b maillage sol": 0.6,
+      "8c arbres": 0.0,
+      "8d grille physique": 0.1,
+      "9 export GLB": 0.1
+    },
+    "total_s": 16.2
+  },
   "e840500_n6513200_w800": {
     "arbres": 8865,
     "batiments": 503,
