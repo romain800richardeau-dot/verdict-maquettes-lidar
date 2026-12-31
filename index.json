@@ -2296,6 +2296,36 @@
     },
     "total_s": 32.1
   },
+  "e624500_n6523600": {
+    "arbres": 8116,
+    "batiments": 29,
+    "cote_m": 500,
+    "dalles": 1,
+    "date": "2026-12-31",
+    "label": "Gentioux-Pigerolles",
+    "lat": 45.807847,
+    "lon": 2.027829,
+    "mo": 8.6,
+    "phys": true,
+    "plages": 0,
+    "points": 6294121,
+    "telechargees": 1,
+    "temps": {
+      "1 geometrie": 0.0,
+      "2 dalles WFS": 0.8,
+      "4 telechargement dalles": 4.4,
+      "4b lecture par plages": 0.0,
+      "5 crop + fusion": 3.4,
+      "6 emprises BDTOPO": 0.8,
+      "7 roofer": 1.6,
+      "8a maillage batiments": 0.0,
+      "8b maillage sol": 0.4,
+      "8c arbres": 0.1,
+      "8d grille physique": 0.1,
+      "9 export GLB": 0.2
+    },
+    "total_s": 11.9
+  },
   "e626200_n6869400": {
     "arbres": 5443,
     "batiments": 105,
