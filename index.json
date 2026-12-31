@@ -7363,6 +7363,36 @@
     },
     "total_s": 17
   },
+  "e931800_n6895500_w600": {
+    "arbres": 1661,
+    "batiments": 2103,
+    "cote_m": 600,
+    "dalles": 2,
+    "date": "2026-12-31",
+    "label": "Metz",
+    "lat": 49.117349,
+    "lon": 6.175915,
+    "mo": 13.75,
+    "phys": true,
+    "plages": 0,
+    "points": 6710875,
+    "telechargees": 2,
+    "temps": {
+      "1 geometrie": 0.0,
+      "2 dalles WFS": 1.4,
+      "4 telechargement dalles": 64.2,
+      "4b lecture par plages": 0.0,
+      "5 crop + fusion": 3.0,
+      "6 emprises BDTOPO": 1.7,
+      "7 roofer": 45.1,
+      "8a maillage batiments": 3.4,
+      "8b maillage sol": 0.4,
+      "8c arbres": 0.0,
+      "8d grille physique": 5.4,
+      "9 export GLB": 0.3
+    },
+    "total_s": 125.0
+  },
   "e939400_n6577500_w1200": {
     "arbres": 8805,
     "batiments": 927,
