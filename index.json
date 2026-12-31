@@ -6405,6 +6405,36 @@
     "mo": 11.03,
     "phys": true
   },
+  "e844700_n6510000_w1200": {
+    "arbres": 8766,
+    "batiments": 1264,
+    "cote_m": 1200,
+    "dalles": 4,
+    "date": "2026-12-31",
+    "label": "Feyzin",
+    "lat": 45.674229,
+    "lon": 4.858848,
+    "mo": 11.15,
+    "phys": true,
+    "plages": 0,
+    "points": 67159984,
+    "telechargees": 4,
+    "temps": {
+      "1 geometrie": 0.0,
+      "2 dalles WFS": 0.9,
+      "4 telechargement dalles": 43.1,
+      "4b lecture par plages": 0.0,
+      "5 crop + fusion": 21.0,
+      "6 emprises BDTOPO": 1.1,
+      "7 roofer": 62.1,
+      "8a maillage batiments": 1.7,
+      "8b maillage sol": 0.3,
+      "8c arbres": 0.3,
+      "8d grille physique": 2.7,
+      "9 export GLB": 0.2
+    },
+    "total_s": 133.3
+  },
   "e845000_n6318600_w800": {
     "arbres": 6647,
     "batiments": 1350,
