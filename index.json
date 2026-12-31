@@ -29,6 +29,36 @@
     },
     "total_s": 70.1
   },
+  "e1043000_n6297600": {
+    "arbres": 1395,
+    "batiments": 265,
+    "cote_m": 500,
+    "dalles": 2,
+    "date": "2026-12-31",
+    "label": "Nice",
+    "lat": 43.694225,
+    "lon": 7.255717,
+    "mo": 9.73,
+    "phys": true,
+    "plages": 0,
+    "points": 6625496,
+    "telechargees": 2,
+    "temps": {
+      "1 geometrie": 0.0,
+      "2 dalles WFS": 1.3,
+      "4 telechargement dalles": 43.3,
+      "4b lecture par plages": 0.0,
+      "5 crop + fusion": 2.0,
+      "6 emprises BDTOPO": 1.1,
+      "7 roofer": 15.7,
+      "8a maillage batiments": 0.5,
+      "8b maillage sol": 0.2,
+      "8c arbres": 0.0,
+      "8d grille physique": 0.9,
+      "9 export GLB": 0.1
+    },
+    "total_s": 65.1
+  },
   "e1049200_n6841900": {
     "arbres": 1223,
     "batiments": 494,
