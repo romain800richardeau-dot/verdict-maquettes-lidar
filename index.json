@@ -29,6 +29,36 @@
     },
     "total_s": 70.1
   },
+  "e1049200_n6841900": {
+    "arbres": 1223,
+    "batiments": 494,
+    "cote_m": 500,
+    "dalles": 4,
+    "date": "2026-12-31",
+    "label": "Strasbourg",
+    "lat": 48.58301,
+    "lon": 7.737181,
+    "mo": 10.67,
+    "phys": true,
+    "plages": 0,
+    "points": 3369922,
+    "telechargees": 4,
+    "temps": {
+      "1 geometrie": 0.0,
+      "2 dalles WFS": 0.9,
+      "4 telechargement dalles": 3.4,
+      "4b lecture par plages": 0.0,
+      "5 crop + fusion": 2.1,
+      "6 emprises BDTOPO": 1.1,
+      "7 roofer": 21.0,
+      "8a maillage batiments": 2.2,
+      "8b maillage sol": 0.6,
+      "8c arbres": 0.0,
+      "8d grille physique": 3.5,
+      "9 export GLB": 0.2
+    },
+    "total_s": 35.0
+  },
   "e1050300_n6867800": {
     "batiments": 233,
     "date": "2026-07-05",
