@@ -6937,6 +6937,36 @@
     },
     "total_s": 85.8
   },
+  "e864800_n6315500": {
+    "arbres": 3614,
+    "batiments": 1177,
+    "cote_m": 500,
+    "dalles": 2,
+    "date": "2027-01-01",
+    "label": "L'Isle-sur-la-Sorgue",
+    "lat": 43.919231,
+    "lon": 5.052028,
+    "mo": 10.99,
+    "phys": true,
+    "plages": 0,
+    "points": 8276517,
+    "telechargees": 2,
+    "temps": {
+      "1 geometrie": 0.0,
+      "2 dalles WFS": 1.7,
+      "4 telechargement dalles": 18.1,
+      "4b lecture par plages": 0.0,
+      "5 crop + fusion": 4.2,
+      "6 emprises BDTOPO": 9.5,
+      "7 roofer": 29.7,
+      "8a maillage batiments": 2.6,
+      "8b maillage sol": 0.5,
+      "8c arbres": 0.1,
+      "8d grille physique": 4.1,
+      "9 export GLB": 0.2
+    },
+    "total_s": 70.6
+  },
   "e865000_n6315600_w800": {
     "arbres": 7384,
     "batiments": 1809,
