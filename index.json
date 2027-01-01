@@ -7608,6 +7608,36 @@
     },
     "total_s": 445.6
   },
+  "e895200_n6622700": {
+    "arbres": 2275,
+    "batiments": 807,
+    "cote_m": 500,
+    "dalles": 2,
+    "date": "2027-01-01",
+    "label": "Lons-le-Saunier",
+    "lat": 46.675971,
+    "lon": 5.554007,
+    "mo": 10.44,
+    "phys": true,
+    "plages": 0,
+    "points": 4024860,
+    "telechargees": 2,
+    "temps": {
+      "1 geometrie": 0.0,
+      "2 dalles WFS": 1.6,
+      "4 telechargement dalles": 19.3,
+      "4b lecture par plages": 0.0,
+      "5 crop + fusion": 2.0,
+      "6 emprises BDTOPO": 1.3,
+      "7 roofer": 19.5,
+      "8a maillage batiments": 2.0,
+      "8b maillage sol": 0.4,
+      "8c arbres": 0.1,
+      "8d grille physique": 3.1,
+      "9 export GLB": 0.2
+    },
+    "total_s": 49.5
+  },
   "e895500_n6245300_w800": {
     "arbres": 5968,
     "batiments": 1916,
