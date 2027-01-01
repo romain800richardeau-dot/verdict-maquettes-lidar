@@ -1,4 +1,34 @@
 {
+  "e1020800_n6780100": {
+    "arbres": 1892,
+    "batiments": 1252,
+    "cote_m": 500,
+    "dalles": 4,
+    "date": "2027-01-01",
+    "label": "Eguisheim",
+    "lat": 48.042521,
+    "lon": 7.307034,
+    "mo": 10.25,
+    "phys": true,
+    "plages": 0,
+    "points": 10201121,
+    "telechargees": 4,
+    "temps": {
+      "1 geometrie": 0.0,
+      "2 dalles WFS": 0.7,
+      "4 telechargement dalles": 3.6,
+      "4b lecture par plages": 0.0,
+      "5 crop + fusion": 4.6,
+      "6 emprises BDTOPO": 1.0,
+      "7 roofer": 28.8,
+      "8a maillage batiments": 2.0,
+      "8b maillage sol": 0.3,
+      "8c arbres": 0.1,
+      "8d grille physique": 2.8,
+      "9 export GLB": 0.2
+    },
+    "total_s": 44.1
+  },
   "e1031400_n6283300_w800": {
     "arbres": 7172,
     "batiments": 837,
