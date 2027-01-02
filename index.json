@@ -4555,6 +4555,36 @@
     },
     "total_s": 96.6
   },
+  "e657800_n6866300": {
+    "arbres": 2227,
+    "batiments": 280,
+    "cote_m": 500,
+    "dalles": 2,
+    "date": "2027-01-02",
+    "label": "Bobigny",
+    "lat": 48.895323,
+    "lon": 2.42443,
+    "mo": 9.17,
+    "phys": true,
+    "plages": 0,
+    "points": 3756575,
+    "telechargees": 2,
+    "temps": {
+      "1 geometrie": 0.0,
+      "2 dalles WFS": 1.6,
+      "4 telechargement dalles": 4.7,
+      "4b lecture par plages": 0.0,
+      "5 crop + fusion": 2.9,
+      "6 emprises BDTOPO": 0.9,
+      "7 roofer": 10.9,
+      "8a maillage batiments": 0.4,
+      "8b maillage sol": 0.4,
+      "8c arbres": 0.1,
+      "8d grille physique": 0.7,
+      "9 export GLB": 0.2
+    },
+    "total_s": 22.7
+  },
   "e658100_n6863700": {
     "arbres": 3698,
     "batiments": 274,
