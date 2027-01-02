@@ -8053,6 +8053,36 @@
     },
     "total_s": 125.0
   },
+  "e933700_n6847900": {
+    "arbres": 1369,
+    "batiments": 304,
+    "cote_m": 500,
+    "dalles": 2,
+    "date": "2027-01-02",
+    "label": "Nancy",
+    "lat": 48.688951,
+    "lon": 6.175705,
+    "mo": 9.54,
+    "phys": true,
+    "plages": 0,
+    "points": 4868164,
+    "telechargees": 2,
+    "temps": {
+      "1 geometrie": 0.0,
+      "2 dalles WFS": 1.5,
+      "4 telechargement dalles": 6.3,
+      "4b lecture par plages": 0.0,
+      "5 crop + fusion": 2.3,
+      "6 emprises BDTOPO": 0.8,
+      "7 roofer": 15.3,
+      "8a maillage batiments": 0.5,
+      "8b maillage sol": 0.4,
+      "8c arbres": 0.0,
+      "8d grille physique": 0.8,
+      "9 export GLB": 0.1
+    },
+    "total_s": 28.1
+  },
   "e939400_n6577500_w1200": {
     "arbres": 8805,
     "batiments": 927,
